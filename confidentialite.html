@@ -19,7 +19,7 @@
 
 <main>
   <h1>Politique de confidentialité</h1>
-  <p class="chapeau">En vigueur au 21 décembre 2026.</p>
+  <p class="chapeau">En vigueur au 22 décembre 2026.</p>
 
   <h2>En un paragraphe</h2>
   <p>L'outil Polminute ne collecte aucune donnée sur qui que ce soit. Il
@@ -31,50 +31,59 @@
   <ul>
     <li><strong>Des vidéos publiques</strong> et leurs transcriptions,
     téléchargées depuis des plateformes publiques.</li>
-    <li><strong>Un jeton d'accès TikTok</strong>, obtenu par OAuth pour le
-    seul compte de l'auteur.</li>
-    <li><strong>Un jeton d'accès Meta</strong>, celui d'un utilisateur
-    système rattaché au portefeuille professionnel de l'auteur, pour sa Page
-    Facebook et son compte Instagram.</li>
+    <li><strong>Les accès aux comptes Polminute</strong> : YouTube, Facebook et
+    Instagram directement ; TikTok et X par l'intermédiaire de Buffer.</li>
   </ul>
-  <p>Les deux jetons sont stockés en clair sur le disque de l'auteur, en
-  lecture restreinte, hors de tout dépôt de code. Chacun n'est transmis qu'à
-  la plateforme qui l'a émis.</p>
+  <p>Ces accès sont stockés sur l'ordinateur de l'auteur, hors de tout dépôt
+  de code. Chacun n'est transmis qu'au service qui l'a émis.</p>
+
+  <h2>À qui l'outil parle</h2>
+  <ul>
+    <li><strong>YouTube, Meta, Buffer</strong> : les extraits à publier et leur
+    légende.</li>
+    <li><strong>Telegram</strong> : les extraits, envoyés à l'auteur seul, qui
+    les valide.</li>
+    <li><strong>Anthropic</strong> : les transcriptions et quelques images des
+    extraits, relues par un assistant avant la validation.</li>
+  </ul>
 
   <h2>Ce qu'il ne fait pas</h2>
   <ul>
     <li>Aucun compte tiers n'est lié, aucune donnée d'autrui n'est lue.</li>
-    <li>Aucune donnée n'est envoyée à un serveur autre que ceux de TikTok et
-    de Meta.</li>
+    <li>Aucune donnée n'est vendue ni partagée à d'autres que les services
+    ci-dessus.</li>
     <li>Aucun cookie, aucune mesure d'audience, aucune publicité.</li>
-    <li>Ce site est statique et n'appelle aucune ressource extérieure : ni
-    police, ni script, ni image hébergée ailleurs. Il ne dépose rien dans le
-    navigateur et ne reçoit aucune information de ses visiteurs.</li>
+    <li>Ce site est statique et n'appelle aucune ressource extérieure. Il ne
+    dépose rien dans le navigateur et ne reçoit aucune information de ses
+    visiteurs.</li>
   </ul>
 
-  <h2>Portée des autorisations TikTok</h2>
-  <p>L'application demande la permission <code>video.upload</code>, et elle
-  seule. Elle permet de déposer une vidéo en brouillon dans la boîte de
-  réception du compte. Elle ne permet pas de publier, ni de lire les données
-  du compte, ni d'agir sur d'autres comptes.</p>
+  <h2>Portée des autorisations YouTube</h2>
+  <p>L'application utilise les services d'interface de programmation de
+  YouTube, avec la permission <code>youtube.force-ssl</code>, pour la seule
+  chaîne Polminute : y déposer une vidéo avec son heure de sortie, vérifier
+  qu'elle est en ligne, supprimer une vidéo annulée avant sa sortie. Elle ne
+  lit ni les commentaires, ni les abonnements, ni les données d'autres
+  comptes. S'appliquent aussi les
+  <a href="https://www.youtube.com/t/terms">conditions d'utilisation de
+  YouTube</a> et les <a href="https://policies.google.com/privacy">règles de
+  confidentialité de Google</a>.</p>
 
   <h2>Portée des autorisations Meta</h2>
   <p>L'application demande <code>instagram_basic</code>,
   <code>instagram_content_publish</code>, <code>pages_show_list</code>,
   <code>pages_read_engagement</code>, <code>pages_manage_posts</code> et
-  <code>business_management</code>. L'utilisateur système qui porte le jeton
-  n'a que l'accès « Contenu » sur la Page et sur le compte Instagram.</p>
-  <p>Concrètement : déposer un Reel en brouillon sur la Page, publier un Reel
-  sur le compte Instagram. Pas de lecture des messages privés, pas d'accès
-  aux statistiques, pas d'accès aux outils publicitaires, aucune action sur
-  un compte tiers.</p>
+  <code>business_management</code>. Concrètement : publier un Reel sur la Page
+  Facebook et sur le compte Instagram de Polminute. Pas de lecture des
+  messages privés, pas d'accès aux outils publicitaires, aucune action sur un
+  compte tiers.</p>
 
   <h2>Conservation et retrait</h2>
-  <p>Le jeton TikTok vaut 24 heures, son jeton de rafraîchissement un an. Le
-  jeton Meta est un jeton d'utilisateur système, sans date d'expiration.</p>
-  <p>Supprimer les fichiers locaux les retire de l'usage. Les autorisations
-  elles-mêmes se révoquent côté plateforme : dans les réglages du compte
-  TikTok, et dans la Meta Business Suite pour le jeton Meta.</p>
+  <p>Supprimer les fichiers locaux retire les accès de l'usage. Les
+  autorisations elles-mêmes se révoquent chez chaque service : pour Google,
+  sur <a href="https://myaccount.google.com/connections">la page des
+  connexions du compte</a> ; pour Meta, dans la Meta Business Suite ; pour
+  TikTok et X, dans Buffer ou dans les réglages du compte.</p>
 
   <h2>Contact</h2>
   <p>Les questions peuvent être adressées par message privé au compte
